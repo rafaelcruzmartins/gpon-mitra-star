@@ -37,6 +37,7 @@ Fibra da Vivo → G7 com OpenWrt (bridge, VLAN 10) → Huawei WiFi Mesh 7 → di
 - [Firmware alternativo: levantamento e limites](docs/firmware-alternativo.md)
 - [OpenWrt no G7 sem adaptador serial](docs/openwrt-sem-adaptador-serial.md) e as [ferramentas usadas](ferramentas/README.md)
 - [Teste com a fibra em 14/11/2026: ensaios e configuração que funcionou](docs/teste-fibra-2026-11-14.md)
+- [Segundo caso, Vivo 2 (Curitiba), 28/11/2026: serviço no VEIP, VLAN 600](docs/caso-vivo2-curitiba.md)
 
 ## Principais achados
 
